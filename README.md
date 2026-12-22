@@ -19,4 +19,4 @@ Open `index.html` in a browser. No build step is required.
 - This site currently links to the supplied public GitHub and LinkedIn profiles.
 
 ## Notes
-The Customer Churn Prediction project is explicitly marked as in progress. Its preliminary F1-score is labelled as a preliminary result, not a final benchmark.
+The Customer Churn Prediction & Decision Intelligence System is marked as completed across six classical machine-learning phases. Reported CV/out-of-fold metrics and the top-100 campaign prioritization finding (84/100 historically churned customers in the training data) are labelled as cross-validation/historical-data analyses, not independent production performance or proven retention outcomes. Planned production-engineering items are listed separately under Future Development.

@@ -85,21 +85,156 @@
     <section class="section projects-section" id="projects">
       <div class="section-label">03 / SELECTED WORK</div>
       <div class="section-content">
-        <div class="section-heading"><h2>Projects &amp; experiments.</h2><p>Work in progress is labelled clearly. Repository links lead to the source.</p></div>
+        <div class="section-heading"><h2>Projects &amp; experiments.</h2><p>Project status and evaluation context are labelled clearly. Repository links lead to the source.</p></div>
         <article class="project-card featured">
-          <div class="project-topline"><span class="project-type">MACHINE LEARNING · IN PROGRESS</span><span class="project-number">PROJECT 01</span></div>
+          <div class="project-topline">
+            <div class="project-topline-left">
+              <span class="project-type">MACHINE LEARNING · DECISION INTELLIGENCE</span>
+              <span class="status-badge completed"><span class="status-badge-dot"></span>COMPLETED</span>
+            </div>
+            <span class="project-number">PROJECT 01</span>
+          </div>
           <div class="project-layout">
-            <div><h3>Customer Churn<br>Prediction</h3><p class="project-desc">An end-to-end classification learning project using the IBM Telco Customer Churn dataset. Focused on data understanding, preprocessing and comparing baseline and predictive models.</p>
-              <div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span></div>
-              <a class="text-link" href="https://github.com/mehul-raj-garg/customer-churn-prediction" target="_blank" rel="noreferrer">View source on GitHub ↗</a>
+            <div>
+              <h3>Customer Churn Prediction &amp; Decision Intelligence System</h3>
+              <p class="project-desc">An end-to-end classical machine-learning project built across six completed phases—from exploratory data analysis and modular preprocessing pipelines to model selection, optimization, interpretation and historical-data decision analysis.</p>
+              <div class="project-meta">
+                <span>DATASET</span>
+                <strong>IBM Telco Customer Churn — 7,043 customer records and 21 columns.</strong>
+              </div>
+              <div class="tags">
+                <span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>Matplotlib</span><span>Seaborn</span><span>Pytest</span><span>Git</span><span>GitHub</span>
+              </div>
+              <div class="project-actions">
+                <a class="button primary" href="https://github.com/mehul-raj-garg/customer-churn-prediction" target="_blank" rel="noreferrer">View source on GitHub ↗</a>
+              </div>
             </div>
             <div class="project-details">
-              <div class="metric"><strong>7,043</strong><span>customer records in dataset</span></div>
-              <div class="metric"><strong>4</strong><span>classification algorithms implemented</span></div>
-              <div class="result-box"><span>PRELIMINARY RESULT</span><strong>0.6040 F1</strong><p>Logistic Regression · held-out result from current experiment. Further validation and model selection are in progress.</p></div>
+              <div class="metric"><strong>7,043</strong><span>customer records</span></div>
+              <div class="metric"><strong>21</strong><span>dataset columns</span></div>
+              <div class="metric"><strong>5</strong><span>models evaluated</span></div>
+              <div class="metric"><strong>15</strong><span>passing pytest tests</span></div>
+              <div class="result-box">
+                <span>MODEL EVALUATION · CV &amp; OUT-OF-FOLD RESULTS</span>
+                <div class="metrics-grid">
+                  <div><strong>0.5974</strong><small>Optimized CV F1</small></div>
+                  <div><strong>0.6357</strong><small>OOF F1 (threshold 0.35)</small></div>
+                  <div><strong>0.7184</strong><small>OOF Recall (threshold 0.35)</small></div>
+                  <div><strong>0.5701</strong><small>OOF Precision (threshold 0.35)</small></div>
+                </div>
+                <p class="result-disclaimer">Cross-validation and out-of-fold results only—not independent production performance.</p>
+              </div>
             </div>
           </div>
-          <div class="phase-line"><span class="done">01 EDA</span><span class="done">02 PREPROCESSING</span><span class="done">03 MODEL DEVELOPMENT</span><span class="active">04 EVALUATION</span><span>05 OPTIMIZATION</span><span>06 BUSINESS ANALYSIS</span></div>
+
+          <div class="phase-line" aria-label="Completed project phases">
+            <span class="done">01 EDA</span>
+            <span class="done">02 PREPROCESSING</span>
+            <span class="done">03 MODEL DEVELOPMENT</span>
+            <span class="done">04 EVALUATION</span>
+            <span class="done">05 OPTIMIZATION</span>
+            <span class="done">06 BUSINESS ANALYSIS</span>
+          </div>
+
+          <div class="phase-grid">
+            <section class="phase-card">
+              <div class="phase-head"><span class="phase-num">PHASE 01</span><span class="phase-status">DONE</span></div>
+              <h4>Data Understanding and EDA</h4>
+              <ul class="phase-list">
+                <li>Dataset exploration and structural analysis.</li>
+                <li>Data-quality investigation.</li>
+                <li>Feature distributions and churn-pattern analysis.</li>
+              </ul>
+            </section>
+            <section class="phase-card">
+              <div class="phase-head"><span class="phase-num">PHASE 02</span><span class="phase-status">DONE</span></div>
+              <h4>Data Cleaning and Preprocessing</h4>
+              <ul class="phase-list">
+                <li>Numeric conversion and missing-value handling.</li>
+                <li>Numerical and categorical imputation.</li>
+                <li>Feature scaling and one-hot encoding in reusable pipelines.</li>
+                <li>Stratified train/test splitting.</li>
+              </ul>
+            </section>
+            <section class="phase-card">
+              <div class="phase-head"><span class="phase-num">PHASE 03</span><span class="phase-status">DONE</span></div>
+              <h4>Model Development</h4>
+              <p class="phase-sub">Five evaluated models:</p>
+              <ol class="phase-list numbered">
+                <li>Dummy Classifier baseline</li>
+                <li>Logistic Regression</li>
+                <li>Decision Tree</li>
+                <li>Random Forest</li>
+                <li>Gradient Boosting</li>
+              </ol>
+            </section>
+            <section class="phase-card">
+              <div class="phase-head"><span class="phase-num">PHASE 04</span><span class="phase-status">DONE</span></div>
+              <h4>Model Evaluation and Selection</h4>
+              <ul class="phase-list">
+                <li>Stratified 5-fold cross-validation.</li>
+                <li>Compared F1, precision, recall, ROC-AUC and average precision.</li>
+                <li>Selected Logistic Regression as the leading practical model based on cross-validation.</li>
+              </ul>
+            </section>
+            <section class="phase-card">
+              <div class="phase-head"><span class="phase-num">PHASE 05</span><span class="phase-status">DONE</span></div>
+              <h4>Model Optimization and Interpretation</h4>
+              <ul class="phase-list">
+                <li>GridSearchCV for Logistic Regression and L1-regularized model selection.</li>
+                <li>Coefficient-based interpretation and probability-threshold analysis.</li>
+                <li>Out-of-fold prediction analysis and business-cost trade-off investigation.</li>
+              </ul>
+              <p class="phase-note">CV / OOF results shown above are cross-validation and out-of-fold results, not independent production performance.</p>
+            </section>
+            <section class="phase-card">
+              <div class="phase-head"><span class="phase-num">PHASE 06</span><span class="phase-status">DONE</span></div>
+              <h4>Business Intelligence and Decision Analysis</h4>
+              <ul class="phase-list">
+                <li>Created low-, medium- and high-risk customer segments.</li>
+                <li>Analyzed characteristics associated with predicted churn risk.</li>
+                <li>Developed four targeted retention strategy hypotheses.</li>
+                <li>Designed a campaign-prioritization score using churn probability and normalized monthly charges, and evaluated a hypothetical top-100 customer campaign.</li>
+              </ul>
+            </section>
+          </div>
+
+          <div class="bi-callout">
+            <span class="bi-label">HISTORICAL-DATA FINDING · TOP-100 CAMPAIGN ANALYSIS</span>
+            <p><strong>84 of the top 100 prioritized customers were historically churned customers in the training data.</strong> This is a historical-data analysis and not proof of actual retention or revenue saved.</p>
+          </div>
+
+          <div class="project-subgrid">
+            <div class="eng-panel">
+              <div class="subpanel-head">
+                <span class="subpanel-label">ENGINEERING &amp; TESTING</span>
+                <span class="status-pill done-pill">COMPLETED</span>
+              </div>
+              <ul class="compact-list">
+                <li>Modular preprocessing pipelines.</li>
+                <li>Automated tests for data cleaning, splitting and preprocessing.</li>
+                <li>15 passing pytest tests.</li>
+                <li>Project documentation.</li>
+                <li>Git version control.</li>
+              </ul>
+            </div>
+            <div class="future-panel">
+              <div class="subpanel-head">
+                <span class="subpanel-label">FUTURE DEVELOPMENT</span>
+                <span class="status-pill planned-pill">PLANNED · NOT COMPLETED</span>
+              </div>
+              <p class="future-desc">Planned production-engineering improvements outside the completed classical ML scope:</p>
+              <div class="planned-tags">
+                <span>FastAPI prediction service</span>
+                <span>Docker containerization</span>
+                <span>CI/CD pipeline</span>
+                <span>Cloud deployment</span>
+                <span>Model and data drift monitoring</span>
+                <span>Automated retraining</span>
+                <span>Advanced explainability with SHAP</span>
+              </div>
+            </div>
+          </div>
         </article>
         <article class="project-card">
           <div class="project-topline"><span class="project-type">PYTHON · DATA VALIDATION</span><span class="project-number">PROJECT 02</span></div>
